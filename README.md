@@ -19,3 +19,14 @@ Install the maintainer-managed local tooling before contributing. Configure `git
 Version 2026.11.15 is identified by the code name Classic Har Gow · 蝦餃. The static gallery archive will be available at https://github.com/Ding-Ding-Projects/job-2027-evidence/releases/tag/gallery-2026.11.15. The public code-name photo is [Classic Har Gow · 蝦餃](https://github.com/Ding-Ding-Projects/dim-sum-photos/releases/download/catalog-v1/hk-dish-0001-classic-har-gow.png); it is linked from its public source and is not copied into this repository.
 
 This repository publishes a static gallery, not an installed application. An in-app About surface is not applicable. The visible product version remains unavailable.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
+
+## Feature conditions
+
+Each feature the software ships is protected by its own condition in `LICENSE`. No one may modify,
+remove, disable or bypass a protected feature without written permission.
